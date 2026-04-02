@@ -1,2 +1,4 @@
 printf("led init");
-printf("beep init");
+printf("buzzer init");
+printf("key init");
+printf("time init");
