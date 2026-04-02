@@ -1,6 +1,7 @@
 printf("led init");
 printf("buzzer init");
 printf("key init");
+printf("deve 000000 init");
 printf("time init");
 printf("pwm init");
 printf("develop init");
